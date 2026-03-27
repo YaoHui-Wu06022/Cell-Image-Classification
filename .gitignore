@@ -1,0 +1,18 @@
+# IDE and Python cache
+.idea/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Local datasets: keep empty folders only
+dataset_train/**
+!dataset_train/.gitkeep
+dataset_test/**
+!dataset_test/.gitkeep
+
+# Generated artifacts
+dataset_process/output/
+output/run_*/
+*.zip
