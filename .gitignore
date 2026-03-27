@@ -11,6 +11,7 @@ dataset_train/**
 !dataset_train/.gitkeep
 dataset_test/**
 !dataset_test/.gitkeep
+G/
 
 # Generated artifacts
 dataset_process/output/
